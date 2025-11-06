@@ -1,0 +1,10 @@
+log4j.rootLogger=WARN,MyIog #这里的WARN表示日志仅记录WARN及以上等级的输出，DEBUG，INFO不做记录
+log4j.appender.Mylog=org.apache.log4j.FileAppender #将日志记录到文件
+log4j.appender.Mylog=org.apache.log4j.RollingFileAppender #滚动时存储
+log4j.appender.Mylog.layout=org.apache.log4j.PatternLayout
+log4j.appender.Mylog.layout.ConversionPattern=%-d{yyyy-MM-dd HH:mm:ss} [%c]-[%p]#:%m%n日志输出格式，%m表示日志信息字符串，%n表示换行
+log4j.appender.Mylog.File=mytest.log #日志文件名称
+log4j.appender.Mylog.MaxFileSize=50KB #每个日志文件最大大小，其它单位MB,GB
+log4j.appender.Mylog.MaxBackupIndex=2 #日志滚动个数，这里2就是只生成mytest.log.1  mytest.log.2
+log4j.appender.Mylog.AppendFile=true #追加模式
+log4j.appender.Mylog.ImmediateFlush=true #即输出
